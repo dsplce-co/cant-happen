@@ -1,7 +1,8 @@
 [package]
 name = "cant-happen"
 description = "A lib and a manifesto on panicking gracefully and only if it can't happen"
-version = "0.1.4"
+version = "0.1.5"
+homepage = "https://dsplce.co/our-work/cant-happen"
 edition = "2024"
 license = "MIT or Apache-2.0"
 exclude = [".zed/*"]
