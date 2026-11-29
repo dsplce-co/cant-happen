@@ -6,12 +6,9 @@ mod utils;
 #[cfg(test)]
 mod tests;
 
-use lazy_static::*;
 use std::sync::OnceLock;
 
-lazy_static! {
-    static ref REPOSITORY_NEW_ISSUE_URL: OnceLock<String> = OnceLock::new();
-}
+static REPOSITORY_NEW_ISSUE_URL: OnceLock<String> = OnceLock::new();
 
 pub trait CantHappen<T> {
     #[cfg_attr(

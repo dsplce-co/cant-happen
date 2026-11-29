@@ -18,13 +18,13 @@ let regex = Regex::new("[a-z]").cant_happen("regular expression is hardcoded");
 
 ### Set GitHub issue creation link
 
-For public projects, you probably want to get your users to report the occurrences of such "impossible" failures as soon as they happen. Make it extra easy for them and set up your GitHub repository's issue creation URL in `cant-happen`. The library will provide them a link to create an issue with the error details pre-filled.
+For public projects, you probably want to get your users to report the occurrences of such "impossible" failures as soon as they happen. Make it extra easy for them and set up your GitHub repository's URL in `cant-happen`. The library will provide them a link to create an issue with the error details pre-filled.
 
 ```rust
 use cant_happen::prelude::*;
 
 fn main() {
-    set_repository_new_issue_url("https://github.com/<your_name>/<your_crate>/issues/new");
+    set_repository_new_issue_url("https://github.com/<your_name>/<your_crate>");
 }
 ```
 
