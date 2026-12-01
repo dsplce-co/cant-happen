@@ -47,7 +47,7 @@ This page lists the licenses of the dependencies used in supabase-plus
 
 ### Overview of licenses:
 
-- [Apache License 2.0](#Apache-2.0) (5)
+- [Apache License 2.0](#Apache-2.0) (4)
 - [MIT License](#MIT) (3)
 
 ### All license text:
@@ -56,7 +56,6 @@ This page lists the licenses of the dependencies used in supabase-plus
 
 #### Used by:
 
-- [lazy_static 1.5.0](https://github.com/rust-lang-nursery/lazy-static.rs)
 - [regex-automata 0.4.13](https://github.com/rust-lang/regex)
 - [regex-syntax 0.8.8](https://github.com/rust-lang/regex)
 - [regex 1.12.2](https://github.com/rust-lang/regex)
@@ -274,7 +273,7 @@ limitations under the License.
 
 #### Used by:
 
-- [cant-happen 0.1.3](https://crates.io/crates/cant-happen)
+- [cant-happen 0.1.5](https://crates.io/crates/cant-happen)
 
 #### License text:
 
